@@ -109,6 +109,114 @@ Understood how a high-level application program is converted into machine code a
 ### Single and double precision floating point extension RV64F & RV64D
 
 <img width="1153" height="671" alt="Screenshot 2026-12-10 171708" src="https://github.com/user-attachments/assets/9a388e7e-ecc9-4da7-a660-51d3c0a4dd27" />
+ 
+###  Application Binary Interface
+
+<img width="1120" height="635" alt="Screenshot 2026-12-10 171747" src="https://github.com/user-attachments/assets/f9e1f9c1-3a72-4614-b74b-71fc09b8510c" />
+
+### Memory Allocation and Stack pointer
+
+<img width="1105" height="622" alt="Screenshot 2026-12-10 171821" src="https://github.com/user-attachments/assets/c7632dad-dd4a-48af-8057-82b0aad18bba" />
+
+
+## Labwork for RISC-V software Toolchain
+
+### program to compute  sum from  1 to N
+### RISCV GCC compile and Disassemble
+### Spike Simulation And Debug
+
+<img width="965" height="1078" alt="Screenshot 2026-12-08 180251" src="https://github.com/user-attachments/assets/f930a2e7-e9e9-42cb-852b-813bc1964a9a" />
+
+<img width="1912" height="1076" alt="Screenshot 2026-12-09 193933" src="https://github.com/user-attachments/assets/7586ba59-30ac-41cb-84d2-005fc348e0d7" />
+
+<img width="1917" height="1078" alt="Screenshot 2026-12-09 194102" src="https://github.com/user-attachments/assets/c53b3495-e412-4e82-a0f8-5f2e03254c04" />
+
+<img width="1917" height="1078" alt="Screenshot 2026-12-09 194159" src="https://github.com/user-attachments/assets/43f3f1ca-cc9f-415d-b1cd-c1effe9241b9" />
+
+<img width="1917" height="1078" alt="Screenshot 2026-12-09 210919" src="https://github.com/user-attachments/assets/44b0c075-8615-4fab-8616-c79b867d0306" />
+
+<img width="1917" height="1078" alt="Screenshot 2026-12-09 211744" src="https://github.com/user-attachments/assets/cad87a77-b690-4d01-b7fb-d5234980173b" />
+
+
+## Disassembly 
+
+<img width="967" height="1078" alt="Screenshot 2026-12-09 222857" src="https://github.com/user-attachments/assets/17b7377f-3368-4bd6-8227-2b66117dba7a" />
+
+<img width="898" height="231" alt="Screenshot 2026-12-09 222912" src="https://github.com/user-attachments/assets/462a3766-972c-422b-a8ba-ac1d67c5bf6e" />
+
+<img width="893" height="663" alt="Screenshot 2026-12-09 223029" src="https://github.com/user-attachments/assets/625d78c0-f201-4322-8cdd-0ccd95b92c7a" />
+
+<img width="1857" height="201" alt="Screenshot 2026-12-09 223724" src="https://github.com/user-attachments/assets/a152567e-b8cb-4417-9b9b-5919eed97fed" />
+
+
+<img width="1917" height="1078" alt="Screenshot 2026-12-09 223813" src="https://github.com/user-attachments/assets/df5e37ef-31f0-46e8-b13f-e336073c36e1" />
+
+
+## Spike
+
+<img width="1917" height="1078" alt="Screenshot 2026-12-09 225318" src="https://github.com/user-attachments/assets/0b05a664-4330-4237-a87a-f19410a39f3e" />
+
+<img width="1843" height="760" alt="Screenshot 2026-12-09 230424" src="https://github.com/user-attachments/assets/0587f52e-7447-4612-902e-117754627aea" />
+
+<img width="1856" height="312" alt="Screenshot 2026-12-09 230444" src="https://github.com/user-attachments/assets/3b24dbb6-c0df-46ca-aa4e-0706f1c400ee" />
+
+
+<img width="1917" height="1078" alt="Screenshot 2026-12-09 230605" src="https://github.com/user-attachments/assets/2e39e0b6-3d3d-429c-88de-ff96ce143373" />
+
+<img width="852" height="532" alt="Screenshot 2026-12-09 230624" src="https://github.com/user-attachments/assets/a68a5b09-2f82-434d-a23e-3a81e723aae9" />
+
+
+## RISC-V Lab Commands
+
+### 1. GCC Compilation
+Compile a C program using GCC.
+
+```bash
+gcc program.c -o program
+./program
+```
+
+### 2. RISC-V GCC Compilation
+Compile C code for the RISC-V architecture.
+
+```bash
+riscv64-unknown-elf-gcc -O2 -march=rv64imac -mabi=lp64 -o program.elf program.c
+```
+
+### 3. Disassembly
+Convert the compiled RISC-V executable into readable assembly instructions.
+
+```bash
+riscv64-unknown-elf-objdump -d program.elf
+```
+
+### 4. Spike Simulation
+Run the RISC-V program using the Spike simulator.
+
+```bash
+spike pk program.elf
+```
+
+### 5. Debugging
+Run Spike in debug mode.
+
+```bash
+spike -d pk program.elf
+```
+
+Useful Spike debug commands:
+
+| Command | Purpose |
+|---|---|
+| `r` | Display registers |
+| `reg 0` | Display integer registers |
+| `pc` | Display program counter |
+| `q` | Quit debugger |
+
+
+
+
+
 
 
 
