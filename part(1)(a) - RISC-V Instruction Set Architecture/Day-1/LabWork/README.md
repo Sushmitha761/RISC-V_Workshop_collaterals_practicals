@@ -299,6 +299,8 @@ Understood binary representation, bit positions, MSB, LSB and 64-bit integer sto
 
 <img width="1836" height="203" alt="Screenshot 2026-12-09 233231" src="https://github.com/user-attachments/assets/b9305694-b901-44b5-989e-32fc5890d6e3" />
 
+<img width="1917" height="375" alt="Screenshot 2026-12-09 234535" src="https://github.com/user-attachments/assets/b1f86137-b195-4f75-942e-810346e5b09a" /> 
+
 <img width="1842" height="237" alt="Screenshot 2026-12-09 233257" src="https://github.com/user-attachments/assets/b8d8db67-edd9-4b01-95a4-6e4ee252f291" />
 
 
@@ -306,7 +308,6 @@ Understood binary representation, bit positions, MSB, LSB and 64-bit integer sto
 
 ### Lab to find highest and lowest number
 
-<img width="1917" height="375" alt="Screenshot 2026-12-09 234535" src="https://github.com/user-attachments/assets/b1f86137-b195-4f75-942e-810346e5b09a" /> 
 
 <img width="1303" height="597" alt="Screenshot 2026-12-10 173145" src="https://github.com/user-attachments/assets/a28550f4-8690-47df-abb6-c8b36ed82e73" />
 
