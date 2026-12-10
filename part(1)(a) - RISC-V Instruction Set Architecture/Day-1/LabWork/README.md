@@ -215,8 +215,103 @@ Useful Spike debug commands:
 
 
 
+## 🔢 Integer Number Representation in RISC-V
+
+RISC-V represents integer values in binary (0s and 1s).
+
+<img width="1302" height="668" alt="Screenshot 2026-12-10 172149" src="https://github.com/user-attachments/assets/34ad1408-3837-427d-8c2a-70ef1478f09d" />
+
+<img width="1303" height="597" alt="Screenshot 2026-12-10 173145" src="https://github.com/user-attachments/assets/5fa3982b-19a6-4d22-a863-c4aac55a268d" />
 
 
+### 📌 Important Terms
+
+| Term | Meaning |
+|---|---|
+| Bit | Smallest unit of data (0 or 1) |
+| Byte | 8 bits |
+| Half Word | 16 bits |
+| Word | 32 bits |
+| Double Word | 64 bits |
+| MSB | Most Significant Bit |
+| LSB | Least Significant Bit |
+
+### 💻 64-bit Number Representation
+
+A 64-bit value contains 64 bits, from bit 63 to bit 0.
+
+```text
+  MSB                                      LSB
+   ↓                                        ↓
+┌────┬────┬────┬────┬────┬────┬────┬────┐
+│ 63 │ 62 │ .. │ .. │ .. │ .. │  1 │  0 │
+└────┴────┴────┴────┴────┴────┴────┴────┘
+              64 Bits
+```
+<img width="1198" height="657" alt="Screenshot 2026-12-10 172347" src="https://github.com/user-attachments/assets/21b494a2-2799-433c-bc0b-795b776234d9" />
+
+
+### ➕ Signed Integer Representation
+
+RISC-V uses **Two's Complement** to represent signed integers.
+
+- Positive numbers: MSB is usually `0`.
+- Negative numbers: represented using Two's Complement.
+
+
+<img width="1198" height="657" alt="Screenshot 2026-12-10 172347" src="https://github.com/user-attachments/assets/943a53c1-ace3-4da7-930e-7b7284bb6ce4" />
+
+<img width="1110" height="742" alt="Screenshot 2026-12-10 172435" src="https://github.com/user-attachments/assets/bc090c2e-cf79-4f8f-8ada-8e82374919d4" />
+
+<img width="1202" height="497" alt="Screenshot 2026-12-10 172642" src="https://github.com/user-attachments/assets/652b17c6-aade-4162-ac9d-98184d0d2283" />
+
+<img width="1317" height="581" alt="Screenshot 2026-12-10 172730" src="https://github.com/user-attachments/assets/ccba8f94-a2c3-4c02-991e-1f6d6e9325ba" />
+
+
+
+
+### 🎯 Learning Outcome
+
+Understood binary representation, bit positions, MSB, LSB and 64-bit integer storage in RISC-V
+
+
+### labwork screenshots :
+
+<img width="1917" height="1077" alt="Screenshot 2026-12-09 231840" src="https://github.com/user-attachments/assets/8efe746f-cc4f-4085-8942-8e426211b2bb" />
+<img width="1916" height="1071" alt="Screenshot 2026-12-09 231912" src="https://github.com/user-attachments/assets/338c0f32-e539-49fc-addf-f062341ebd9b" />
+
+
+<img width="773" height="103" alt="Screenshot 2026-12-09 232126" src="https://github.com/user-attachments/assets/898cf353-fdf0-4eff-a158-3738aac42da1" />
+
+<img width="878" height="263" alt="Screenshot 2026-12-09 232133" src="https://github.com/user-attachments/assets/a376742b-b1b3-45aa-8a48-df34bb5b44ae" />
+
+<img width="887" height="205" alt="Screenshot 2026-12-09 232158" src="https://github.com/user-attachments/assets/1e9ea62e-8523-473b-8f22-7d02c49986b4" />
+
+<img width="1861" height="241" alt="Screenshot 2026-12-09 232507" src="https://github.com/user-attachments/assets/d939da8b-719c-4d05-a955-a50d3a4ccc6e" />
+
+###  Vim  
+
+<img width="1363" height="810" alt="Screenshot 2026-12-09 232538" src="https://github.com/user-attachments/assets/27381fa8-433d-4b6c-b102-e96ea59c44f8" />
+### ouput
+<img width="1853" height="203" alt="Screenshot 2026-12-09 232759" src="https://github.com/user-attachments/assets/e65b07d8-12aa-465f-ba3d-ccf7715c1179" />
+
+<img width="900" height="250" alt="Screenshot 2026-12-09 232832" src="https://github.com/user-attachments/assets/1b29c9fe-abcc-4b73-a045-5d280f271ede" />
+
+<img width="1836" height="203" alt="Screenshot 2026-12-09 233231" src="https://github.com/user-attachments/assets/b9305694-b901-44b5-989e-32fc5890d6e3" />
+
+<img width="1842" height="237" alt="Screenshot 2026-12-09 233257" src="https://github.com/user-attachments/assets/b8d8db67-edd9-4b01-95a4-6e4ee252f291" />
+
+
+<img width="667" height="432" alt="Screenshot 2026-12-09 233345" src="https://github.com/user-attachments/assets/60b53801-d08f-4b55-bc43-e1f38000469e" />
+
+### Lab to find highest and lowest number
+
+<img width="1917" height="375" alt="Screenshot 2026-12-09 234535" src="https://github.com/user-attachments/assets/b1f86137-b195-4f75-942e-810346e5b09a" /> 
+
+<img width="1303" height="597" alt="Screenshot 2026-12-10 173145" src="https://github.com/user-attachments/assets/a28550f4-8690-47df-abb6-c8b36ed82e73" />
+
+
+<img width="817" height="267" alt="Screenshot 2026-12-09 234619" src="https://github.com/user-attachments/assets/cba45945-ed5a-4def-b727-c07feb432767" />
 
 
 
