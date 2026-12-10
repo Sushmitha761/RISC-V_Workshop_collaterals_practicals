@@ -100,7 +100,8 @@ Understood how a high-level application program is converted into machine code a
 
 ### Base Integer Instructions RV64I 
 
-<img width="1145" height="667" alt="Screenshot 2026-12-10 171531" src="https://github.com/user-attachments/assets/7cdaa1c7-3ded-48c6-8bcd-8e596b35271b" />
+<img width="1092" height="675" alt="Screenshot 2026-12-10 171558" src="https://github.com/user-attachments/assets/4cff2fd1-302e-40b6-be12-8c32bedbfb3b" />
+
 
 ### Multiply extension RV64M
 
