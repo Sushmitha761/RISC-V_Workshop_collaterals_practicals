@@ -338,3 +338,658 @@ After completing Day 1, the following concepts are covered:
 
 
 
+
+## 2. Lab Work for RISC-V Software Toolchain
+
+### 2.1 Introduction to RISC-V Practical Environment
+
+The RISC-V Software Toolchain provides a set of tools to compile, assemble, link, inspect, and execute programs designed for RISC-V processors.
+
+In this lab, we use C programs to understand how high-level code is converted into RISC-V machine instructions.
+
+**Objectives of this lab:**
+
+- Write and execute C programs.
+- Understand RISC-V cross-compilation.
+- Generate assembly and machine code.
+- Inspect executable files using disassembly.
+- Simulate program execution using Spike.
+- Understand basic debugging techniques.
+
+### 2.2 Program to Compute the Sum from 1 to N
+
+**Aim:** Write a C program to calculate the sum of natural numbers from 1 to N.
+
+**Mathematical formula:**
+
+\[
+Sum = \frac{N(N+1)}{2}
+\]
+
+For example, if N = 5:
+
+\[
+Sum = 1+2+3+4+5 = 15
+\]
+
+**C Program:**
+
+```c
+#include <stdio.h>
+
+int main()
+{
+    int n = 100;
+    int sum = 0;
+
+    for (int i = 1; i <= n; i++)
+    {
+        sum = sum + i;
+    }
+
+    printf("Sum of numbers from 1 to %d is %d\n", n, sum);
+
+    return 0;
+}
+```
+
+**Output:**
+
+```text
+Sum of numbers from 1 to 100 is 5050
+```
+
+**Program Explanation:**
+
+1. `n = 100` specifies the upper limit.
+2. `sum = 0` initializes the sum.
+3. The `for` loop starts from 1.
+4. Each number is added to the previous sum.
+5. The loop continues until `i` becomes greater than 100.
+6. The final result is displayed using `printf()`.
+
+### Program Execution Flow
+
+```mermaid
+flowchart TD
+    A["Start"] --> B["Initialize n = 100"]
+    B --> C["Initialize sum = 0, i = 1"]
+    C --> D{"Is i <= n?"}
+    D -->|Yes| E["sum = sum + i"]
+    E --> F["i = i + 1"]
+    F --> D
+    D -->|No| G["Print sum = 5050"]
+    G --> H["Stop"]
+```
+
+### 2.3 GCC Compilation
+
+GCC stands for GNU Compiler Collection. It is used to compile C and other supported programming languages.
+
+A normal GCC compiler generates executable code for the system on which it runs.
+
+**Compile using GCC:**
+
+```bash
+gcc sum1ton.c -o sum1ton
+```
+
+**Execute the program:**
+
+```bash
+./sum1ton
+```
+
+**Expected output:**
+
+```text
+Sum of numbers from 1 to 100 is 5050
+```
+
+### 2.4 RISC-V Cross Compilation
+
+Cross-compilation means compiling a program on one computer for execution on a different target architecture.
+
+For example, we can use an x86 Linux computer to compile a program for a RISC-V processor.
+
+The RISC-V GCC compiler is called a cross-compiler because it generates code for the RISC-V target architecture.
+
+**Compilation command:**
+
+```bash
+riscv64-unknown-elf-gcc sum1ton.c -o sum1ton
+```
+
+**Important compiler options:**
+
+| Option | Description |
+|---|---|
+| `-o` | Specifies the output file name |
+| `-O0` | No optimization |
+| `-O2` | Optimization for performance |
+| `-Ofast` | Enables aggressive optimizations |
+| `-march=rv64imac` | Specifies the target instruction set |
+| `-mabi=lp64` | Specifies the application binary interface |
+
+Example:
+
+```bash
+riscv64-unknown-elf-gcc -O2 -march=rv64imac -mabi=lp64 sum1ton.c -o sum1ton
+```
+
+**Note:** Compiler options should match the target processor and the installed toolchain configuration.
+
+### Cross-Compilation Flow
+
+```mermaid
+flowchart TD
+    A["C Program on Host Computer"] --> B["RISC-V Cross Compiler"]
+    B --> C["RISC-V Object Code"]
+    C --> D["Linker"]
+    D --> E["RISC-V Executable"]
+    E --> F["RISC-V Simulator or Hardware"]
+```
+
+### 2.5 RISC-V Code Compilation and Disassembly
+
+Disassembly is the process of converting machine-code instructions into a human-readable assembly representation.
+
+It helps us understand how the compiler translates C statements into processor instructions.
+
+**Command:**
+
+```bash
+riscv64-unknown-elf-objdump -d sum1ton
+```
+
+Here:
+- `objdump` displays information about object files and executables.
+- `-d` disassembles executable sections.
+- `sum1ton` is the generated executable file.
+
+**Example RISC-V Assembly Instruction:**
+
+```assembly
+add a0, a1, a2
+```
+
+Meaning:
+
+- `a1` contains the first operand.
+- `a2` contains the second operand.
+- `add` performs addition.
+- The result is stored in `a0`.
+
+**Why is disassembly important?**
+
+- Helps understand compiler output.
+- Shows the actual processor instructions.
+- Helps study registers and instruction formats.
+- Useful for debugging and performance analysis.
+
+### 2.6 Understanding Spike Simulator
+
+Spike is an instruction set simulator for RISC-V.
+
+It allows developers to execute RISC-V programs in a simulated environment without requiring a physical RISC-V processor.
+
+**Main uses of Spike:**
+
+- Simulating RISC-V instruction execution.
+- Testing compiled RISC-V programs.
+- Understanding processor behavior.
+- Debugging programs.
+- Learning RISC-V architecture.
+
+**Execution command:**
+
+```bash
+spike pk sum1ton
+```
+
+Here:
+- `spike` starts the RISC-V simulator.
+- `pk` is the Proxy Kernel.
+- `sum1ton` is the RISC-V executable.
+
+**Expected output:**
+
+```text
+Sum of numbers from 1 to 100 is 5050
+```
+
+The exact command depends on the executable format and installed simulator environment.
+
+### 2.7 Spike Simulation Flow
+
+```mermaid
+flowchart TD
+    A["C Source Program"] --> B["RISC-V GCC"]
+    B --> C["RISC-V Executable"]
+    C --> D["Spike Simulator"]
+    D --> E["Proxy Kernel"]
+    E --> F["Instruction Execution"]
+    F --> G["Program Output"]
+```
+
+### 2.8 Debugging Using Spike
+
+Debugging is the process of identifying and correcting errors in a program.
+
+Spike provides a debugging mode that allows us to inspect processor execution.
+
+**Start Spike in interactive debugging mode:**
+
+```bash
+spike -d pk sum1ton
+```
+
+Some useful Spike debugger commands:
+
+| Command | Purpose |
+|---|---|
+| `help` | Displays available debugger commands |
+| `reg 0 a0` | Displays register `a0` in hart 0 |
+| `pc 0` | Displays the program counter |
+| `q` | Quits the debugger |
+
+**Important concepts:**
+
+- **Program Counter (PC):** Holds the address of the instruction being executed.
+- **Register:** Small, fast storage locations inside the processor.
+- **Instruction:** An operation that the processor executes.
+- **Debugging:** Helps inspect program execution and identify errors.
+
+### 2.9 Complete RISC-V Practical Workflow
+
+```mermaid
+flowchart TD
+    A["Write C Program"] --> B["Compile using RISC-V GCC"]
+    B --> C["Generate Executable"]
+    C --> D["Inspect using Objdump"]
+    D --> E["Run using Spike"]
+    E --> F["Check Program Output"]
+    F --> G["Debug if Required"]
+    G --> H["Verify Final Result"]
+```
+
+### 2.10 Practical Commands Summary
+
+| Operation | Command |
+|---|---|
+| Compile using GCC | `gcc sum1ton.c -o sum1ton` |
+| Run GCC output | `./sum1ton` |
+| Compile for RISC-V | `riscv64-unknown-elf-gcc sum1ton.c -o sum1ton` |
+| Disassemble | `riscv64-unknown-elf-objdump -d sum1ton` |
+| Run using Spike | `spike pk sum1ton` |
+| Debug using Spike | `spike -d pk sum1ton` |
+
+### 2.11 Learning Outcomes
+
+After completing this lab, we can:
+
+- Write and execute basic C programs.
+- Understand the role of GCC and RISC-V cross-compilers.
+- Convert C programs into RISC-V executable files.
+- Inspect assembly instructions using Objdump.
+- Simulate RISC-V programs using Spike.
+- Understand basic debugging concepts.
+- Identify the difference between host and target architectures.
+
+### Key Takeaways
+
+- GCC compiles C programs into executable files.
+- Cross-compilation generates code for a different target architecture.
+- Objdump helps inspect machine instructions.
+- Spike simulates RISC-V processor execution.
+- Debugging helps understand and correct program errors.
+
+
+
+## 3. Integer Number Representation
+
+### 3.1 Introduction to Number Representation
+
+A computer stores and processes all data in binary form.
+
+Binary number system uses only two digits:
+
+- `0` – OFF / LOW
+- `1` – ON / HIGH
+
+Each binary digit is called a **bit**.
+
+A group of 4 bits is called a **nibble**, and a group of 8 bits is called a **byte**.
+
+| Unit | Number of Bits |
+|---|---:|
+| Bit | 1 |
+| Nibble | 4 |
+| Byte | 8 |
+| Half Word | 16 |
+| Word (RV32) | 32 |
+| Double Word (RV64) | 64 |
+
+In RISC-V, RV32 uses a 32-bit architecture, whereas RV64 uses a 64-bit architecture.
+
+### 3.2 Understanding the Binary Number System
+
+The binary number system is a base-2 number system.
+
+Every position represents a power of 2.
+
+**Example: Convert binary 1011 into decimal.**
+
+| Binary Digit | Power of 2 | Value |
+|---|---:|---:|
+| 1 | 2³ | 8 |
+| 0 | 2² | 0 |
+| 1 | 2¹ | 2 |
+| 1 | 2⁰ | 1 |
+
+Therefore:
+
+\[
+1011_2 = 8+0+2+1 = 11_{10}
+\]
+
+**Binary to Decimal Diagram**
+
+```text
+Binary:       1       0       1       1
+              |       |       |       |
+Power:       2³      2²      2¹      2⁰
+              |       |       |       |
+Value:        8       0       2       1
+
+              8 + 0 + 2 + 1 = 11
+```
+
+### 3.3 64-Bit Number System for Unsigned Numbers
+
+An unsigned integer represents only non-negative values.
+
+It does not use a bit to indicate a negative sign. All 64 bits are available to represent the number's magnitude.
+
+**Range of a 64-bit unsigned integer:**
+
+\[
+0 \text{ to } 2^{64}-1
+\]
+
+\[
+0 \text{ to } 18,446,744,073,709,551,615
+\]
+
+**Important points:**
+
+- Uses all 64 bits for the number.
+- Represents zero and positive numbers.
+- Cannot represent negative numbers.
+- Maximum value is \(2^{64}-1\).
+
+**64-Bit Unsigned Representation**
+
+```text
+Bit position:
+
+63                                                0
++------------------------------------------------+
+| 0 | 0 | 0 | 0 | ................. | 0 | 0 | 1 |
++------------------------------------------------+
+                 64 Bits
+```
+
+**Example:**
+
+Decimal number 13 in binary:
+
+\[
+13 = 8+4+1
+\]
+
+\[
+13_{10}=1101_2
+\]
+
+In 64-bit unsigned representation:
+
+```text
+00000000 00000000 00000000 00000000
+00000000 00000000 00000000 00001101
+```
+
+### 3.4 64-Bit Number System for Signed Numbers
+
+A signed integer represents both positive and negative numbers.
+
+In modern computer systems, signed integers are generally represented using the **Two's Complement** method.
+
+In a 64-bit signed integer:
+
+- The most significant bit (MSB) indicates the sign.
+- `0` represents a non-negative number.
+- `1` represents a negative number.
+
+**Range of a 64-bit signed integer:**
+
+\[
+-2^{63} \text{ to } 2^{63}-1
+\]
+
+\[
+-9,223,372,036,854,775,808
+\]
+
+to
+
+\[
+9,223,372,036,854,775,807
+\]
+
+**64-Bit Signed Representation**
+
+```text
+63                                                0
++------------------------------------------------+
+| S |                Remaining 63 Bits           |
++------------------------------------------------+
+
+S = Sign bit
+0 = Positive or zero
+1 = Negative
+```
+
+### 3.5 Understanding Two's Complement
+
+Two's complement is a method used to represent negative integers in binary.
+
+To find the negative representation of a number:
+
+1. Convert the positive number into binary.
+2. Invert every bit (0 becomes 1 and 1 becomes 0).
+3. Add 1 to the result.
+
+**Example: Represent -5 using 8 bits.**
+
+Step 1: Convert +5 into 8-bit binary.
+
+```text
+00000101
+```
+
+Step 2: Invert all bits.
+
+```text
+11111010
+```
+
+Step 3: Add 1.
+
+```text
+  11111010
++ 00000001
+-----------
+  11111011
+```
+
+Therefore:
+
+\[
+-5 = 11111011_2
+\]
+
+in 8-bit two's complement representation.
+
+**Two's Complement Conversion Diagram**
+
+```mermaid
+flowchart TD
+    A["Start with +5"] --> B["Binary: 00000101"]
+    B --> C["Invert all bits"]
+    C --> D["11111010"]
+    D --> E["Add 1"]
+    E --> F["11111011"]
+    F --> G["Final Result: -5"]
+```
+
+### 3.6 Difference Between Signed and Unsigned Numbers
+
+The same binary pattern can represent different decimal values depending on whether it is interpreted as signed or unsigned.
+
+**Example using 8 bits:**
+
+```text
+Binary: 11111111
+```
+
+As an unsigned number:
+
+\[
+11111111_2 = 255
+\]
+
+As a signed two's complement number:
+
+\[
+11111111_2 = -1
+\]
+
+| Feature | Unsigned Integer | Signed Integer |
+|---|---|---|
+| Represents | Zero and positive values | Negative, zero and positive values |
+| Sign bit | No separate sign bit | MSB indicates sign |
+| 8-bit minimum | 0 | -128 |
+| 8-bit maximum | 255 | 127 |
+| 64-bit minimum | 0 | -2⁶³ |
+| 64-bit maximum | 2⁶⁴ - 1 | 2⁶³ - 1 |
+
+### 3.7 Visual Comparison of 8-Bit Ranges
+
+```mermaid
+flowchart TD
+    A["8-Bit Number Representation"]
+    A --> B["Unsigned"]
+    A --> C["Signed - Two's Complement"]
+    B --> D["0 to 255"]
+    C --> E["-128 to +127"]
+```
+
+### 3.8 Signed and Unsigned Numbers in C
+
+C provides different integer data types for signed and unsigned values.
+
+**Example Program:**
+
+```c
+#include <stdio.h>
+
+int main()
+{
+    signed int a = -10;
+    unsigned int b = 10;
+
+    printf("Signed value = %d\n", a);
+    printf("Unsigned value = %u\n", b);
+
+    return 0;
+}
+```
+
+**Output:**
+
+```text
+Signed value = -10
+Unsigned value = 10
+```
+
+**Important format specifiers:**
+
+| Format Specifier | Purpose |
+|---|---|
+| `%d` | Signed decimal integer |
+| `%u` | Unsigned decimal integer |
+| `%x` | Hexadecimal integer |
+| `%o` | Octal integer |
+
+### 3.9 Understanding Integer Overflow
+
+Integer overflow occurs when a calculation produces a value outside the range supported by the data type.
+
+**Example:**
+
+An 8-bit unsigned integer can store values from 0 to 255.
+
+If we add 1 to 255, the result wraps around to 0 in 8-bit unsigned arithmetic.
+
+```text
+  11111111  (255)
++ 00000001  (1)
+-----------
+1 00000000
+
+Stored 8-bit result: 00000000 (0)
+```
+
+**Note:** Signed integer overflow in C is undefined behavior. Do not assume that signed values always wrap around.
+
+### 3.10 Why Integer Representation Is Important in RISC-V
+
+Integer representation is important because the processor performs arithmetic and logical operations using binary data stored in registers.
+
+RISC-V provides instructions for arithmetic, comparison, and data movement.
+
+Examples:
+
+| Instruction | Description |
+|---|---|
+| `ADD` | Adds two register values |
+| `SUB` | Subtracts one register value from another |
+| `ADDI` | Adds an immediate value |
+| `SLT` | Signed less-than comparison |
+| `SLTU` | Unsigned less-than comparison |
+
+**Signed and Unsigned Comparison Example:**
+
+```assembly
+slt  x5, x6, x7
+sltu x8, x6, x7
+```
+
+- `SLT` performs a signed comparison.
+- `SLTU` performs an unsigned comparison.
+
+The same bit pattern can produce different comparison results depending on the instruction used.
+
+### 3.11 Key Takeaways
+
+- Computers represent data using binary digits (0 and 1).
+- One byte contains 8 bits.
+- RV64 uses 64-bit integer registers.
+- Unsigned 64-bit integers represent values from 0 to 2⁶⁴ - 1.
+- Signed 64-bit integers generally use two's complement representation.
+- Signed 64-bit range is -2⁶³ to 2⁶³ - 1.
+- Two's complement is used to represent negative numbers.
+- Signed and unsigned values can interpret the same binary pattern differently.
+- RISC-V provides separate signed and unsigned comparison instructions.
+
