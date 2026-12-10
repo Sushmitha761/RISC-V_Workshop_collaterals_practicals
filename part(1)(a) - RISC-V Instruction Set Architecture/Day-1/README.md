@@ -20,7 +20,7 @@
 
 ## 1. Introduction to RISC-V ISA
 
-### 🔹 RISC-V?
+### 🔹 RISC-V
 
 RISC-V is an open-standard Instruction Set Architecture (ISA) based on Reduced Instruction Set Computer (RISC) principles.
 
