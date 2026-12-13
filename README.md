@@ -85,3 +85,12 @@ Electronics and Communication Engineering (ECE)
 ## ⭐ Conclusion
 
 This repository documents my Day 1 and Day 2 practical activities, experiments, and understanding of RISC-V architecture and Assembly programming.
+
+
+
+
+## 🎥 Workshop Presentation Video
+
+**RISC-V Day 1 & Day 2 Practical Learning and Implementation**
+
+[Watch My Workshop Video](https://drive.google.com/file/d/1H2nVUuTPfYIOdU2ouV496AQBfhzcNbHc/view)
