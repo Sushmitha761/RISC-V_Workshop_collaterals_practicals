@@ -994,8 +994,5 @@ The same bit pattern can produce different comparison results depending on the i
 - RISC-V provides separate signed and unsigned comparison instructions.
 
 
-<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/d059c336-497d-47f5-afa3-529136b868cb" />
-
-
 
 <img width="768" height="1024" alt="image" src="https://github.com/user-attachments/assets/fd2f7ce1-9d16-4aba-b4da-885368c6bf3a" />
