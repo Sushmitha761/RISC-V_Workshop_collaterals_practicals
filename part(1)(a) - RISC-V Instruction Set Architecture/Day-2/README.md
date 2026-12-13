@@ -1,4 +1,5 @@
-## Day-2  ABI
+# Day-2  APPLICATION BINARY INTERFACE
+
 ## 🔗 Introduction to ABI (Application Binary Interface)
 
 ABI defines the rules for communication between software programs and the processor.
