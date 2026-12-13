@@ -493,5 +493,8 @@ int main() {
 ### 🚀 Overall Outcome
 Successfully gained practical knowledge of RISC-V architecture, compilation, Assembly programming, ABI conventions, function calls and simulation using Spike.
 
+
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/d059c336-497d-47f5-afa3-529136b868cb" />
+
 ### 💡 Skills Gained
 `RISC-V` | `C Programming` | `Assembly Language` | `GCC` | `Spike` | `ABI` | `Debugging`
