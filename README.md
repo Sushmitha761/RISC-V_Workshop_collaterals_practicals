@@ -1,0 +1,87 @@
+# 🚀 RISC-V Workshop – Practicals and Learning
+
+## 📌 Introduction
+
+This repository contains my practical work and documentation from the RISC-V Workshop.
+
+The workshop focuses on understanding RISC-V architecture, instruction set, compilation, Assembly programming, ABI concepts, and processor execution.
+
+## 🎯 Workshop Objectives
+
+- Understand RISC-V architecture and ISA fundamentals.
+- Learn C and RISC-V compilation processes.
+- Practice Assembly language programming.
+- Understand ABI and register conventions.
+- Execute and debug programs using the Spike simulator.
+- Implement algorithms using RISC-V Assembly.
+
+## 📘 Day 1 – Introduction to RISC-V
+
+Topics Covered:
+
+- Introduction to RISC-V Architecture and Basic Keywords.
+- From Applications to Hardware.
+- GCC and RISC-V GCC Compilation.
+- Disassembly using Object Dump.
+- Spike Simulation and Debugging.
+- Integer Number Representation.
+- Basic Assembly Instructions.
+
+## 📗 Day 2 – ABI and Assembly Programming
+
+Topics Covered:
+
+- Introduction to Application Binary Interface (ABI).
+- RISC-V Register Conventions.
+- Memory Allocation for Double Words.
+- Load, Add and Store Instructions.
+- RISC-V Instruction Formats – R, I and S Types.
+- Lab Work Using ABI Function Calls.
+- Sum of 1 to N Algorithm Using Assembly.
+- Review of Assembly Function Calls.
+
+## 🛠️ Tools and Technologies
+
+| Tool | Purpose |
+|---|---|
+| GCC | C program compilation |
+| RISC-V GCC | RISC-V program compilation |
+| Spike | RISC-V instruction set simulator |
+| Object Dump | Disassembly |
+| Assembly | Low-level programming |
+| GitHub | Documentation and project management |
+
+## 📂 Repository Structure
+
+```text
+RISC-V_Workshop_collaterals_practicals/
+│
+├── README.md
+│
+└── part(1)(a) - RISC-V Instruction Set Architecture/
+    │
+    ├── labs/
+    │
+    ├── Day-1/
+    │
+    └── Day-2/
+```
+
+## 🎯 Learning Outcomes
+
+- Understood RISC-V architecture and processor fundamentals.
+- Practiced compilation, disassembly and simulation.
+- Worked with Assembly instructions and registers.
+- Understood ABI conventions and function calls.
+- Implemented the Sum of 1 to N algorithm using Assembly.
+- Gained practical experience with RISC-V development tools.
+
+## 👩‍💻 Author
+
+**Sushmitha Konda**
+
+Electronics and Communication Engineering (ECE)
+
+## ⭐ Conclusion
+
+This repository documents my Day 1 and Day 2 practical activities, experiments, and understanding of RISC-V architecture and Assembly programming.
