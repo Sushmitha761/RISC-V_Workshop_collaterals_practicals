@@ -280,7 +280,7 @@ Here, `$reset` is a TL-Verilog signal, while `*reset` references an existing Ver
 
 The `$` symbol is one of the fundamental elements of TL-Verilog syntax. It is used to identify and work with TL-Verilog signals, making hardware descriptions more structured, readable, and easier to maintain.
 
-# ## ✨ Beauty of TL-Verilog & Makerchip
+# ✨ Beauty of TL-Verilog & Makerchip
 
 - **Design Abstraction** – Simplifies complex hardware design.
 - **Pipeline Efficiency** – Enables structured, stage-based hardware modeling.
