@@ -169,7 +169,7 @@ Registers: Store multiple bits of binary data.
 
 <img width="1917" height="1078" alt="Screenshot 2026-12-19 152836" src="https://github.com/user-attachments/assets/94bcf196-7673-4c72-9294-e5f78908502b" />
 
-## Symbols,Command and Description
+## Symbols
 
 | Symbol / Command | Description |
 |---|---|
