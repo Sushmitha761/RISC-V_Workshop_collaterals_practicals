@@ -94,6 +94,11 @@ They are generally used for arithmetic and data-processing operations.
 ## Diagram
 <img width="1917" height="1072" alt="Screenshot 2026-12-19 114444" src="https://github.com/user-attachments/assets/8b742589-67b1-45cc-9f04-bbf3885e1d9f" />
 
+## Alu
+
+<img width="1600" height="807" alt="image" src="https://github.com/user-attachments/assets/d257cd7f-7a5b-463d-b9c5-9c0466c95a4d" />
+
+
 ## Mux and Side mux
 <img width="1917" height="1078" alt="Screenshot 2026-12-19 120856" src="https://github.com/user-attachments/assets/153ca42a-bb7d-4f8c-ad75-5e381e849f2a" />
 
