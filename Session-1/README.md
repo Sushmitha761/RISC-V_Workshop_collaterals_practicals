@@ -67,13 +67,18 @@ Result = 62.50
 ## 📸 Execution Screenshots
 
 ### Source Code
-![Source Code](images/divide_source_code.png)
+![Source Code](<img width="1917" height="1078" alt="Divide_Source_Code (2)" src="https://github.com/user-attachments/assets/4a6948bd-668d-404c-9a84-bdcbb54780b0" />
+)
 
 ### GCC Execution
-![GCC Output](images/gcc_output.png)
+![GCC Output](<img width="1917" height="1078" alt="GCC_Output" src="https://github.com/user-attachments/assets/9931c69d-bd36-4b68-b74d-ea1e428bafce" />
+)
 
 ### RISC-V Spike Execution
-![Spike Output](images/riscv_spike_output.png)
+![Spike Output](<img width="1351" height="352" alt="RISCV_Spike_Output" src="https://github.com/user-attachments/assets/faee0375-5374-4184-98c7-11c24cf29f06" />
+)
+<img width="1375" height="275" alt="Lab3_divide" src="https://github.com/user-attachments/assets/90988fb8-e6d2-4a6a-8092-560b604652aa" />
+
 
 ## 📊 Observations
 - The program accepts a three-digit integer.
