@@ -92,3 +92,36 @@ Successfully compiled and executed the division program using GCC and RISC-V GCC
 - RISC-V program simulation using Spike.
 - Comparison of native and RISC-V execution.
 
+## ⚡ Important Commands Used
+
+| Command | Purpose |
+|---|---|
+| `ls` | Lists files and directories |
+| `cd samples` | Moves into the samples directory |
+| `gcc divide.c -o divide` | Compiles C program using GCC |
+| `./divide` | Executes the GCC compiled program |
+| `riscv64-unknown-elf-gcc divide.c -o divide_riscv` | Compiles program for RISC-V architecture |
+| `spike pk divide_riscv` | Executes RISC-V program using Spike simulator |
+| `ls -l divide.c divide divide_riscv` | Displays file details and permissions |
+
+### Command Execution Flow
+
+**Native GCC:**
+```bash
+gcc divide.c -o divide
+./divide
+```
+
+**RISC-V GCC and Spike:**
+```bash
+riscv64-unknown-elf-gcc divide.c -o divide_riscv
+spike pk divide_riscv
+```
+
+**Input:** 125
+
+**Output:** 62.50
+
+### Key Learning
+Learned the basic Linux terminal commands, native GCC compilation, RISC-V cross-compilation, and program execution using the Spike simulator.
+
