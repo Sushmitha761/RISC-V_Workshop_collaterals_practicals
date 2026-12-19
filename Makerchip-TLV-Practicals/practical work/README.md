@@ -56,7 +56,8 @@ Implemented and simulated fundamental logic gates using TL-Verilog.
 A combinational circuit is a digital logic circuit in which the output depends only on the present input values. It does not store previous input data and does not require memory elements.
 
 Combinational circuits are designed using basic logic gates such as AND, OR, NOT, NAND, NOR, XOR, and XNOR.
-Working Principle:
+
+## Working Principle:
 
 The circuit receives one or more binary inputs.
 
@@ -66,7 +67,7 @@ The circuit produces the corresponding output immediately after the propagation 
 
 The output changes whenever the input values change.
 
-Characteristics:
+## Characteristics:
 
 Output depends only on current inputs.
 
@@ -108,7 +109,7 @@ A sequential circuit is a digital logic circuit in which the output depends on b
 
 Sequential circuits are commonly designed using Flip-Flops, Registers, and Counters. They usually operate with a clock signal to control the timing of state changes.
 
-Working Principle:
+## Working Principle:
 
 The circuit receives binary input signals.
 
@@ -118,7 +119,7 @@ The clock signal controls when the stored state is updated.
 
 The output depends on the current inputs and the stored state.
 
-Characteristics:
+## Characteristics:
 
 Output depends on present inputs and previous states.
 
@@ -130,7 +131,7 @@ Can store and update binary information.
 
 Used in systems that require data storage and sequential operations.
 
-Types of Sequential Circuits:
+## Types of Sequential Circuits:
 
 Flip-Flops: Store one bit of binary information.
 
@@ -148,6 +149,148 @@ Registers: Store multiple bits of binary data.
 ## Counter
 
 <img width="1917" height="1078" alt="Screenshot 2026-12-19 141538" src="https://github.com/user-attachments/assets/e25b99c6-dcae-40c2-b567-0ca095834d99" />
+
+## Up-Down Counter
+
+<img width="1917" height="1078" alt="Screenshot 2026-12-19 145542" src="https://github.com/user-attachments/assets/1b6eff21-0e15-4632-b5a4-d12826ffa17e" />
+
+<img width="1917" height="1078" alt="Screenshot 2026-12-19 145640" src="https://github.com/user-attachments/assets/3fbf5d38-975b-474e-81b6-9c38a443cf0d" />
+
+
+##  TLV pipelines
+
+<img width="1917" height="1078" alt="Screenshot 2026-12-19 150450" src="https://github.com/user-attachments/assets/08451fdd-0947-4ff9-8bca-0dfe95a009b3" />
+
+<img width="1917" height="1078" alt="Screenshot 2026-12-19 150714" src="https://github.com/user-attachments/assets/c679a85a-7ded-452a-81a3-f2230a7691d1" />
+
+## $valid
+
+<img width="1917" height="1078" alt="Screenshot 2026-12-19 152722" src="https://github.com/user-attachments/assets/86a89122-afdc-4f8e-ab6b-cd847e93033f" />
+
+<img width="1917" height="1078" alt="Screenshot 2026-12-19 152836" src="https://github.com/user-attachments/assets/94bcf196-7673-4c72-9294-e5f78908502b" />
+
+| Symbol / Command | Description |
+|---|---|
+| $ | TL-Verilog signal prefix |
+| \TLV | TL-Verilog code section |
+| * | Verilog signal reference |
+| >>1 | Previous pipeline cycle |
+| >>2 | Two cycles earlier |
+| = | Assignment |
+| ! | Logical NOT |
+| & | Bitwise AND |
+| | | Bitwise OR |
+| ^ | Bitwise XOR |
+| ?: | Ternary operator |
+| [] | Bit selection |
+
+# `$` Sign in TL-Verilog
+
+## Introduction
+
+In TL-Verilog (Transaction-Level Verilog), the `$` symbol is used as a prefix to identify signals and variables declared within the TL-Verilog design.
+
+It helps distinguish TL-Verilog signals from conventional Verilog signals and provides a structured way to describe hardware functionality.
+
+## Purpose of the `$` Sign
+
+1. **Signal Identification:** The `$` symbol identifies a TL-Verilog signal.
+2. **Signal Declaration:** It is used when defining new signals in TL-Verilog.
+3. **Signal Assignment:** It allows values and expressions to be assigned to TL-Verilog signals.
+4. **Pipeline Management:** It is used with pipeline-related constructs to manage signals across different stages.
+5. **Code Readability:** It makes TL-Verilog signals easier to identify and understand.
+
+## Syntax
+
+```verilog
+$signal_name = expression;
+```
+
+## Examples
+
+### 1. Signal Assignment
+
+```verilog
+$input = 10;
+$output = $input;
+```
+
+Here:
+- `$input` stores the value 10.
+- `$output` receives the value of `$input`.
+
+### 2. Arithmetic Operation
+
+```verilog
+$a = 10;
+$b = 20;
+$sum = $a + $b;
+```
+
+Output:
+```text
+$sum = 30
+```
+
+### 3. Logical Operation
+
+```verilog
+$a = 1;
+$b = 0;
+$result = $a & $b;
+```
+
+Output:
+```text
+$result = 0
+```
+
+### 4. Pipeline Signal
+
+```verilog
+$previous = >>1$current;
+```
+
+Here:
+- `$current` represents the current pipeline signal.
+- `>>1` refers to the previous pipeline stage.
+- `$previous` receives the value from the previous stage.
+
+## Difference Between `$` and `*`
+
+| Symbol | Description |
+|---|---|
+| `$` | Identifies a TL-Verilog signal |
+| `*` | References an existing Verilog signal |
+
+Example:
+
+```verilog
+$reset = *reset;
+```
+
+Here, `$reset` is a TL-Verilog signal, while `*reset` references an existing Verilog signal.
+
+## Important Points
+
+- `$` is part of the TL-Verilog signal name.
+- It is not a mathematical operator.
+- It is not used for multiplication.
+- It helps distinguish TL-Verilog signals from conventional Verilog signals.
+
+The `$` symbol is one of the fundamental elements of TL-Verilog syntax. It is used to identify and work with TL-Verilog signals, making hardware descriptions more structured, readable, and easier to maintain.
+
+# ## ✨ Beauty of TL-Verilog & Makerchip
+
+- **Design Abstraction** – Simplifies complex hardware design.
+- **Pipeline Efficiency** – Enables structured, stage-based hardware modeling.
+- **Timing Abstraction** – Makes timing relationships easier to manage.
+- **RTL Generation** – Translates TL-Verilog designs into Verilog RTL.
+- **Interactive Simulation** – Enables quick functional testing.
+- **Waveform Visualization** – Reveals signal transitions and clock-cycle behavior.
+- **Hardware Visualization** – Connects code with actual circuit structures.
+- **Design Verification** – Helps validate functionality before implementation.
+- **Modular Design** – Encourages reusable and organized hardware development.
 
 
 
