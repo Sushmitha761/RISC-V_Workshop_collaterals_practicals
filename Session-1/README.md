@@ -67,16 +67,15 @@ Result = 62.50
 ## 📸 Execution Screenshots
 
 ### Source Code
-![Source Code](<img width="1917" height="1078" alt="Divide_Source_Code (2)" src="https://github.com/user-attachments/assets/4a6948bd-668d-404c-9a84-bdcbb54780b0" />)
+<img width="1917" height="1078" alt="Divide_Source_Code (2)" src="https://github.com/user-attachments/assets/f24e3f03-8f30-4135-b3d3-3479519c2236" />
 
 ### GCC Execution
-![GCC Output](<img width="1917" height="1078" alt="GCC_Output" src="https://github.com/user-attachments/assets/9931c69d-bd36-4b68-b74d-ea1e428bafce" />)
+ <img width="1917" height="1078" alt="GCC_Output" src="https://github.com/user-attachments/assets/6b89f2e5-f96b-4763-80a0-3d2176e1d550" />
 
-### RISC-V Spike Execution
-![Spike Output](<img width="1351" height="352" alt="RISCV_Spike_Output" src="https://github.com/user-attachments/assets/faee0375-5374-4184-98c7-11c24cf29f06" />)
-
-<img width="1375" height="275" alt="Lab3_divide" src="https://github.com/user-attachments/assets/90988fb8-e6d2-4a6a-8092-560b604652aa" />
-
+ ### RISC-V Spike Execution
+ <img width="1375" height="275" alt="Lab3_divide" src="https://github.com/user-attachments/assets/3cc60b69-035f-4496-93a8-1bd84459f149" />
+ 
+<img width="1351" height="352" alt="RISCV_Spike_Output" src="https://github.com/user-attachments/assets/a9e4ac57-a5e9-485b-b267-e97240e27d6f" />
 
 ## 📊 Observations
 - The program accepts a three-digit integer.
