@@ -149,9 +149,9 @@ The design passes when the output is valid and the calculated result equals 107.
 
 
 ```
-
+````
 ##  Learning Outcomes
-
+```
 Through this assignment, I learned:
 
 - Student-ID-based operand derivation.
@@ -160,9 +160,9 @@ Through this assignment, I learned:
 - Data and valid signal propagation.
 - Simulation waveform analysis.
 - Verification of arithmetic outputs.
-
+```
 ## ✅ Conclusion
-
+```
 Successfully implemented and simulated a student-ID-based pipelined arithmetic design using TL-Verilog in Makerchip.
 
 The design performs multiplication and addition in separate pipeline stages. The final output is **107 (Decimal), equivalent to 6B (Hexadecimal)**, and matches the manual calculation.
