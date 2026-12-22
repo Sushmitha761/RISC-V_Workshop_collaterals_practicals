@@ -4,13 +4,13 @@
   <b>RTL Design | TL-Verilog | Makerchip</b>
 </p>
 
-## 📌 Overview
+##  Overview
 
 This assignment focuses on designing and simulating a student-ID-based arithmetic circuit using **TL-Verilog** in the **Makerchip IDE**.
 
 The arithmetic operation is derived from the selected numeric student ID and implemented using a two-stage pipeline. The design is verified through simulation waveforms.
 
-## 🎯 Objectives
+##  Objectives
 
 - Derive arithmetic operands from the selected numeric student ID.
 - Implement the specified arithmetic operation using TL-Verilog.
@@ -52,7 +52,7 @@ Y = 100 + 7 = 107
 
 **Final Result: 107 (Decimal) = 6B (Hexadecimal)**
 
-## ⚙️ Pipeline Architecture
+##  Pipeline Architecture
 
 The design uses two arithmetic pipeline stages.
 
@@ -83,7 +83,7 @@ The design uses two arithmetic pipeline stages.
        valid_out = valid_s1
 ```
 
-## 💻 TL-Verilog Implementation
+##  TL-Verilog Implementation
 
 The design is implemented using TL-Verilog in Makerchip.
 
@@ -130,7 +130,7 @@ The simulation waveform confirms:
 
 The simulated output matches the theoretical calculation.
 
-## 🧪 Verification
+##  Verification
 
 The output is checked using the following condition:
 
@@ -141,7 +141,7 @@ The output is checked using the following condition:
 
 The design passes when the output is valid and the calculated result equals 107.
 
-## 🛠️ Tools and Technologies
+## Tools and Technologies
 
 - **Makerchip IDE** – Design and simulation environment
 - **TL-Verilog** – Hardware design language
@@ -150,7 +150,7 @@ The design passes when the output is valid and the calculated result equals 107.
 
 ```
 
-## 🎓 Learning Outcomes
+##  Learning Outcomes
 
 Through this assignment, I learned:
 
