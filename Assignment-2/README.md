@@ -150,7 +150,7 @@ The design passes when the output is valid and the calculated result equals 107.
 
 ```
 
-## 🎓 Learning Outcomes
+##  Learning Outcomes
 
 Through this assignment, I learned:
 
