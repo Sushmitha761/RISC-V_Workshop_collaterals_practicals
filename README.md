@@ -1,12 +1,12 @@
-# 🚀 RISC-V Workshop – Practicals and Learning
+#  RISC-V Workshop – Practicals and Learning
 
-## 📌 Introduction
+##  Introduction
 
 This repository contains my practical work and documentation from the RISC-V Workshop.
 
 The workshop focuses on understanding RISC-V architecture, instruction set, compilation, Assembly programming, ABI concepts, and processor execution.
 
-## 🎯 Workshop Objectives
+##  Workshop Objectives
 
 - Understand RISC-V architecture and ISA fundamentals.
 - Learn C and RISC-V compilation processes.
@@ -15,7 +15,7 @@ The workshop focuses on understanding RISC-V architecture, instruction set, comp
 - Execute and debug programs using the Spike simulator.
 - Implement algorithms using RISC-V Assembly.
 
-## 📘 Day 1 – Introduction to RISC-V
+##  Day 1 – Introduction to RISC-V
 
 Topics Covered:
 
@@ -27,7 +27,7 @@ Topics Covered:
 - Integer Number Representation.
 - Basic Assembly Instructions.
 
-## 📗 Day 2 – ABI and Assembly Programming
+##  Day 2 – ABI and Assembly Programming
 
 Topics Covered:
 
@@ -40,7 +40,7 @@ Topics Covered:
 - Sum of 1 to N Algorithm Using Assembly.
 - Review of Assembly Function Calls.
 
-## 🛠️ Tools and Technologies
+##  Tools and Technologies
 
 | Tool | Purpose |
 |---|---|
@@ -50,24 +50,11 @@ Topics Covered:
 | Object Dump | Disassembly |
 | Assembly | Low-level programming |
 | GitHub | Documentation and project management |
-
-## 📂 Repository Structure
-
-```text
-RISC-V_Workshop_collaterals_practicals/
-│
-├── README.md
-│
-└── part(1)(a) - RISC-V Instruction Set Architecture/
-    │
-    ├── labs/
-    │
-    ├── Day-1/
-    │
-    └── Day-2/
 ```
 
-## 🎯 Learning Outcomes
+```
+
+##  Learning Outcomes
 
 - Understood RISC-V architecture and processor fundamentals.
 - Practiced compilation, disassembly and simulation.
@@ -76,7 +63,7 @@ RISC-V_Workshop_collaterals_practicals/
 - Implemented the Sum of 1 to N algorithm using Assembly.
 - Gained practical experience with RISC-V development tools.
 
-## 👩‍💻 Author
+##  Author
 
 **Sushmitha Konda**
 
