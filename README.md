@@ -80,4 +80,4 @@ This repository documents my Day 1 and Day 2 practical activities, experiments, 
 
 **RISC-V Day 1 & Day 2 Practical Learning and Implementation**
 
-[Watch My Workshop Video](https://drive.google.com/file/d/1H2nVUuTPfYIOdU2ouV496AQBfhzcNbHc/view)
+[Watch My Workshop Video](https://drive.google.com/file/d/1H2nVUuTPfYIOdU2ouV496AQBfhzcNbHc/view?usp=sharing)
