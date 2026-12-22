@@ -23,7 +23,38 @@ The arithmetic operation is derived from the selected numeric student ID and imp
 **Original Student ID:** `25EG504G07`  
 **Selected Numeric ID:** `25407`
 
-As permitted by the faculty, the selected numeric ID is `25407`.
+ the selected numeric ID is `25407`.
+ ##  Student ID Selection
+
+### Selection five-digit numeric ID from my original student ID
+
+
+My original student ID is 25EG504G07 .
+
+First, I excluded the alphabets `EG` and obtained the numeric sequence `2550407`.
+
+From these digits, I selected five digits in their original order: `2, 5, 4, 0, and 7`.
+
+Therefore, my selected five-digit numeric ID is **25407**.
+
+
+##  Derive the operands 
+
+
+- A = 25
+- B = 4
+- C = 07 = 7
+- D = 2 + 5 + 4 + 0 + 7 = 18
+
+## Arithmetic operation Selection 
+
+
+Based on the last digit (7), I selected:
+
+Y = (A × B) + C
+
+
+Y = (25 × 4) + 7 = 107 (Decimal) = 6B (Hexadecimal).
 
 | Parameter | Derivation | Value |
 |---|---|---:|
@@ -161,7 +192,7 @@ Through this assignment, I learned:
 - Simulation waveform analysis.
 - Verification of arithmetic outputs.
 
-## ✅ Conclusion
+##  Conclusion
 
 Successfully implemented and simulated a student-ID-based pipelined arithmetic design using TL-Verilog in Makerchip.
 
