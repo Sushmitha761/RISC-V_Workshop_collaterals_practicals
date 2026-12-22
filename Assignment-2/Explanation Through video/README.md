@@ -4,7 +4,7 @@
 
 **Video Presentation:**
 
-[Watch Assignment 2 Video](https://drive.google.com/drive/u/1/folders/103VPQw3KXK90mHU0rwwrUsyW-TJhyt6w)
+[Watch Assignment 2 Video](https://drive.google.com/file/d/11PIA4I92F1VpbUwdxbN72rNHxCuaPQDP/view?usp=sharing)
 
 **Topics Covered:**
 1. Student ID and operand selection
