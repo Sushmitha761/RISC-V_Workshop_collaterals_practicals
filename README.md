@@ -74,6 +74,56 @@ Electronics and Communication Engineering (ECE)
 This repository documents my Day 1 and Day 2 practical activities, experiments, and understanding of RISC-V architecture and Assembly programming.
 
 
+ # Day 3: Digital Logic Using Makerchip and TL-Verilog
+
+## Overview
+Day 3 focuses on understanding digital logic design using TL-Verilog and Makerchip IDE. It covers four major concepts: Combinational Logic, Sequential Logic, Pipelined Logic and Validity.
+
+## Skills Covered
+
+### 1. Combinational Logic
+- Introduction to basic logic gates (AND, OR, NOT, NAND, NOR, XOR, XNOR).
+- Multiplexer (MUX) implementation and working.
+- Introduction to Makerchip IDE.
+- Combinational calculator and logic implementation.
+
+### 2. Sequential Logic
+- Introduction to sequential circuits.
+- Understanding clock-based operations.
+- Counter implementation.
+- Sequential calculator design.
+
+### 3. Pipelined Logic
+- Introduction to pipelining and retiming.
+- Advantages of pipelined architecture.
+- Understanding pipeline stages and data flow.
+- Error detection in computation pipelines.
+- Pipelined multiplier implementation and waveform analysis.
+
+### 4. Validity (When Conditions)
+- Introduction to validity and its advantages.
+- Conditional execution using `when` conditions.
+- Total distance logic demonstration.
+- Calculator with validity and visual debugging.
+- Calculator with single-value memory.
+
+## Tools Used
+- Makerchip IDE
+- TL-Verilog
+- Waveform Viewer
+- Pipeline Visualization
+
+## Key Learnings
+- Understood combinational and sequential circuit behavior.
+- Learned MUX operation and counter design.
+- Explored pipeline architecture and partial-product multiplication.
+- Understood validity-based data processing.
+- Practiced hardware simulation and waveform debugging.
+
+## Conclusion
+Day 3 helped me strengthen my understanding of digital logic design and its practical implementation using TL-Verilog and Makerchip. These concepts provide a foundation for learning processor architecture and RISC-V hardware design.
+
+
 
 
 ## 🎥 Workshop Presentation Video
