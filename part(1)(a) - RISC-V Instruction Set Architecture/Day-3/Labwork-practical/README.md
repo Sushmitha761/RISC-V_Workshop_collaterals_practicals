@@ -177,7 +177,7 @@ Motivation: clock signals are distributed to every flip-flop.
 ## Fibonacci example 
 <img width="1917" height="1078" alt="Screenshot 2026-12-25 224144" src="https://github.com/user-attachments/assets/9a07c773-090d-4dd9-9eda-a70eb156c5eb" />
 <img width="1917" height="1078" alt="Screenshot 2026-12-25 224226" src="https://github.com/user-attachments/assets/54a5f959-7595-4a4a-b161-e7ad5d2b21c4" />
-## Alignment 
+##  Alignment 
 <img width="1917" height="1078" alt="Screenshot 2026-12-25 230710" src="https://github.com/user-attachments/assets/dbe38afb-a4f0-44f7-890b-63a43a39fe79" />
 <img width="1917" height="1078" alt="Screenshot 2026-12-25 230723" src="https://github.com/user-attachments/assets/86126fed-d995-4863-b330-9e3a52cff055" />
 <img width="1917" height="1078" alt="Screenshot 2026-12-25 230814" src="https://github.com/user-attachments/assets/6c897133-04e7-431e-9cad-da79b628ee41" />
