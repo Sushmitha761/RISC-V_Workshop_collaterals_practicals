@@ -15,6 +15,7 @@ The workshop focuses on understanding RISC-V architecture, instruction set, comp
 - Execute and debug programs using the Spike simulator.
 - Implement algorithms using RISC-V Assembly.
 
+
 ##  Day 1 – Introduction to RISC-V
 
 Topics Covered:
@@ -123,6 +124,22 @@ Day 3 focuses on understanding digital logic design using TL-Verilog and Makerch
 ## Conclusion
 Day 3 helped me strengthen my understanding of digital logic design and its practical implementation using TL-Verilog and Makerchip. These concepts provide a foundation for learning processor architecture and RISC-V hardware design.
 
+# Day 04 – Register File Detailed and Testbench
+
+## 1. Introduction
+
+In Day 4 of the RISC-V MYTH Workshop, I learned about the internal working of the Register File and its importance in processor architecture. I also studied how a testbench is used to verify the functionality of a processor.
+
+The Register File is an important part of the processor because it stores temporary data required during instruction execution.
+
+##  Important Learning Outcomes
+
+- Understood the internal architecture of the Register File.
+- Learned the purpose of two read ports and one write port.
+- Understood register read and write operations.
+- Learned how instruction fields identify source and destination registers.
+- Understood the purpose of a testbench.
+- Learned how to verify the processor output using simulation.
 
 
 
